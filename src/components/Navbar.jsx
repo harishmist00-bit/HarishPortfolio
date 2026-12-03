@@ -187,7 +187,7 @@ const Navbar = () => {
               truncate
             "
           >
-            SUBASH
+            HARISH
           </h1>
         </div>
 
@@ -245,7 +245,7 @@ const Navbar = () => {
 
           {/* Hire Me */}
           <a
-            href="tel:+918072854180"
+            href="tel:+919342077629"
             className="
               bg-[#0da7f3]
               text-black
