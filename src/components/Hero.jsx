@@ -166,8 +166,7 @@ const Hero = () => {
               lg:leading-8
             "
           >
-            Full Stack Python Developer with 2 years of experience building responsive, scalable web applications using Python, Django, React.js, REST APIs, and MySQL. Passionate about delivering innovative digital solutions.
-          </p>
+            Results-driven Full Stack Python Developer with 2 years of experience developing robust, scalable web applications using Python, Django, React.js, REST APIs, and MySQL. Focused on engineering efficient solutions and delivering exceptional user experiences.
 
           {/* Buttons */}
           <div
