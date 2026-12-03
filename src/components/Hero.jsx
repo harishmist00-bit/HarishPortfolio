@@ -62,7 +62,7 @@ const Hero = () => {
               text-center lg:text-left
             "
           >
-            Hi, I'm Subash!
+            Hi, I'm Harish!
           </h3>
 
           {/* Main Heading */}
@@ -88,7 +88,7 @@ const Hero = () => {
               whitespace-nowrap
             "
           >
-            ANDROID{" "}
+            FULL STACK{" "}
             <span className="text-[#0da7f3]">
               DEVELOPER
             </span>
@@ -134,7 +134,7 @@ const Hero = () => {
           >
             <img
               src={profile}
-              alt="Subash - Android Developer"
+              alt="Harish - Full Stack Developer"
               className="
                 w-full
                 h-full
