@@ -1,7 +1,7 @@
 import { Download } from "lucide-react";
 import profile from "../assets/profile.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faAndroid } from "@fortawesome/free-brands-svg-icons";
+import { faPython } from "@fortawesome/free-brands-svg-icons";
 import cv from "../assets/subash-resume.pdf";
 
 const Hero = () => {
@@ -166,10 +166,7 @@ const Hero = () => {
               lg:leading-8
             "
           >
-            I’m an Android Developer with 1 year of experience
-            building user friendly mobile applications using Java
-            and Android Studio, focused on clean code, performance,
-            and great user experiences.
+            Full Stack Python Developer with 2 years of experience building responsive, scalable web applications using Python, Django, React.js, REST APIs, and MySQL. Passionate about delivering innovative digital solutions.
           </p>
 
           {/* Buttons */}
@@ -253,7 +250,7 @@ const Hero = () => {
               "
             >
               <FontAwesomeIcon
-                icon={faAndroid}
+                icon={faPython}
                 className="
                   text-white
                   text-2xl
