@@ -88,9 +88,9 @@ const Hero = () => {
               whitespace-nowrap
             "
           >
-            FULL STACK{" "}
+            FULL  STACK{" "}
             <span className="text-[#0da7f3]">
-              DEVELOPER
+               DEVELOPER
             </span>
           </h1>
 
