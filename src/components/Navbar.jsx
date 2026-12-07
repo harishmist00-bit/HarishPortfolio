@@ -138,8 +138,8 @@ const Navbar = () => {
             className={`
               bg-[#0da7f3]
 
-              h-[68px]
-              w-[68px]
+              h-[168px]
+              w-[168px]
 
               sm:h-[76px]
               sm:w-[76px]
