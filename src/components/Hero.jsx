@@ -167,7 +167,7 @@ const Hero = () => {
             "
           >
             Results-driven Full Stack Python Developer with 2 years of experience developing robust, scalable web applications using Python, Django, React.js, REST APIs, and MySQL. Focused on engineering efficient solutions and delivering exceptional user experiences.
-
+          </p>
           {/* Buttons */}
           <div
             className="
