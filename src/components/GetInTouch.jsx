@@ -434,7 +434,7 @@ const GetInTouch = () => {
 
         {/* WHATSAPP */}
         <a
-          href="https://wa.me/918072854180"
+          href="https://wa.me/919342077629"
           target="_blank"
           rel="noopener noreferrer"
           className={`flex w-[350px] flex-col items-center justify-center rounded-[11px] border border-gray-200 bg-white p-12 transition duration-300 hover:-translate-y-1 hover:shadow-md ${
@@ -453,13 +453,13 @@ const GetInTouch = () => {
           </h3>
 
           <p className="mt-2 text-[15px] text-gray-500">
-            8072854180
+            9342077629
           </p>
         </a>
 
         {/* PHONE */}
         <a
-          href="tel:+918072854180"
+          href="tel:+919342077629"
           className={`flex w-[350px] flex-col items-center justify-center rounded-[11px] border border-gray-200 bg-white p-12 transition duration-300 hover:-translate-y-1 hover:shadow-md ${
             visible
               ? "animate__animated animate__zoomIn smooth-animation"
@@ -476,7 +476,7 @@ const GetInTouch = () => {
           </h3>
 
           <p className="mt-2 text-[15px] text-gray-500">
-            +91 80728 54180
+            +91 93420 77629
           </p>
         </a>
 
