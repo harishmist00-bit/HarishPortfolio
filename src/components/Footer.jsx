@@ -18,19 +18,19 @@ const Footer = () => {
           >
                             <img
                               src={logo}
-                              alt="Subash Logo"
+                              alt="Harish Logo"
                               className="w-12 h-12 object-contain"
                             />
                             </div>
   
                 
                           <h1 className="text-3xl font-bold px-3 tracking-wide">
-                            SUBASH
+                            Harish
                           </h1>
                         </div>
 
                 <p className="text-center max-w-4xl font-15 font-normal leading-relaxed pb-6 pt-4">
-                    Passionate Android Developer with 1 year of experience in Java and Android Studio, focused on building reliable, user-friendly mobile applications with clean design and efficient performance.
+                    Full Stack Python Developer with 2 years of experience building scalable web applications using Python, Django, React.js, REST APIs, and MySQL, delivering efficient solutions and seamless user experiences.
                 </p>
                 
                 {/* Footer Navigation */}
@@ -83,7 +83,7 @@ const Footer = () => {
 
               {/* Instagram */}
               <a
-                href="https://www.instagram.com/subash_emo_boy_?utm_source=qr&igsh=bnZia3YxdjBjc2Jw"
+                href="https://www.instagram.com/___harish_rya__?knvt=aDcyNXRja3A0NDht"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-white hover:bg-black transition-all duration-300"
@@ -93,7 +93,7 @@ const Footer = () => {
 
               {/* LinkedIn */}
               <a
-                href="https://linkedin.com/in/yourusername"
+                href="https://www.linkedin.com/in/harish-ap-ba0752433?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-white hover:bg-black transition-all duration-300"
@@ -103,7 +103,7 @@ const Footer = () => {
 
               {/* GitHub */}
               <a
-                href="https://github.com/SubashAP"
+                href="https://github.com/harishmist00-bit"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-white hover:bg-black transition-all duration-300"
@@ -114,7 +114,7 @@ const Footer = () => {
             </div>
             <div className="border-t border-slate-200">
                 <div className="max-w-7xl mx-auto px-6 py-4 text-center text-sm font-normal">
-                    © 2026 <a href="index.html"><span className='font-bold'>Subash AP</span>.</a> All rights reserved
+                    © 2026 <a href="index.html"><span className='font-bold'>Harish AP</span>.</a> All rights reserved
                 </div>
             </div>
         </footer>
