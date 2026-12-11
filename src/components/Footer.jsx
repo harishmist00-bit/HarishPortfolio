@@ -1,7 +1,7 @@
 import React from 'react'
 import { FaInstagram, FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FiChevronsRight } from "react-icons/fi";
-import logo from "../assets/logo.png";
+import logo from "../assets/favicon.png";
 
 const Footer = () => {
   return (
