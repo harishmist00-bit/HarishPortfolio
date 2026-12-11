@@ -2,7 +2,7 @@ import { Download } from "lucide-react";
 import profile from "../assets/profile.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPython } from "@fortawesome/free-brands-svg-icons";
-import cv from "../assets/subash-resume.pdf";
+import cv from "../assets/harish-resume.pdf";
 
 const Hero = () => {
   return (
