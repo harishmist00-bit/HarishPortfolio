@@ -19,7 +19,7 @@ const Footer = () => {
                             <img
                               src={logo}
                               alt="Harish Logo"
-                              className="w-12 h-12 object-contain"
+                              className="w-[60px] h-[60px] object-contain"
                             />
                             </div>
   
